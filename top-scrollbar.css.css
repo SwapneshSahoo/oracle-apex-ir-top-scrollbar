@@ -1,0 +1,14 @@
+/*
+ * Oracle APEX Interactive Report - Top Horizontal Scrollbar
+ * Author: Swapnesh Sahoo
+ * Date: December 18, 2026
+ * Description: Enables a horizontal scrollbar at the top of wide
+ *              Interactive Reports by targeting the sticky table
+ *              header wrapper.
+ */
+
+.t-fht-wrapper .t-fht-thead,
+.js-fht-thead {
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+}
